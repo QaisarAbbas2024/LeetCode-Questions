@@ -1011,6 +1011,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub!
 | [3904-smallest-stable-index-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -1147,6 +1148,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub!
 | [3748-sort-matrix-by-diagonals](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3748-sort-matrix-by-diagonals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -1335,6 +1337,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub!
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -1370,6 +1373,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub!
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 | [3678-design-task-manager](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3678-design-task-manager) |
 | [3863-power-grid-maintenance](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3863-power-grid-maintenance) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Prefix Sum
 |  |
