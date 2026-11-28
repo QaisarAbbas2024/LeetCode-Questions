@@ -148,6 +148,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub!
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3360-stone-removal-game](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3433-count-mentions-per-user](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3433-count-mentions-per-user) |
@@ -1804,6 +1805,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub!
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3336-water-bottles-ii](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3336-water-bottles-ii) |
+| [3360-stone-removal-game](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3379-transformed-array) |
 | [3433-count-mentions-per-user](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3433-count-mentions-per-user) |
 | [3498-reverse-degree-of-a-string](https://github.com/QaisarAbbas2024/LeetCode-Questions/tree/master/3498-reverse-degree-of-a-string) |
